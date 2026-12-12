@@ -37,7 +37,7 @@ werden.
 
 Externe Bezugsgrundlagen (Versionsstände vor Freigabe festzulegen):
 
-- Open IAM: <https://github.com/pt9912/open-iam> — öffentlicher Quellvertrag und Anforderungen an führende Quellen.
+- Open IAM: <https://github.com/ida-open/open-iam> — öffentlicher Quellvertrag und Anforderungen an führende Quellen.
 - Frappe REST API: <https://docs.frappe.io/framework/user/en/api/rest>.
 - Frappe HR: <https://docs.frappe.io/hr> und <https://github.com/frappe/hrms>.
 - Frappe Framework: <https://github.com/frappe/frappe>.

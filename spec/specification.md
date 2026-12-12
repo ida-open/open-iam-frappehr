@@ -270,7 +270,7 @@ Kernframeworks abzugleichen. Keine Personalwerte oder Geheimnisse in Attributen;
 
 Quellen:
 
-- <https://github.com/pt9912/open-iam/blob/main/spec/specification.md>
+- <https://github.com/ida-open/open-iam/blob/main/spec/specification.md>
 - <https://docs.frappe.io/framework/user/en/api/rest>
 - <https://github.com/frappe/hrms>
 - <https://github.com/frappe/erpnext>

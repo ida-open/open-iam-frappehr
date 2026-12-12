@@ -12,7 +12,7 @@ Hinweis: Die repo-lokale Source Precedence in harness/README.md führt die Proje
 ## Was ist Open IAM Frappe HR Adapter?
 
 Open IAM Frappe HR Adapter ist eine geplante, eigenständig veröffentlichbare Erweiterung für
-[Open IAM](https://github.com/pt9912/open-iam). Sie bindet [Frappe HR](https://github.com/frappe/hrms)
+[Open IAM](https://github.com/ida-open/open-iam). Sie bindet [Frappe HR](https://github.com/frappe/hrms)
 als führende Identitätsquelle über dessen dokumentierte REST-API an.
 
 Ziel ist die automatisierte Übernahme von Personalbeständen für den Identitätslebenszyklus, ohne manuelle
